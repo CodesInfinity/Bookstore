@@ -16,28 +16,6 @@ Su objetivo es mostrar una estructura limpia, desacoplada y fácil de mantener.
 - **Lombok** *(opcional, para reducir código boilerplate)*
 
 ---
-
-## 🏗️ Estructura del proyecto
-
-```markdown
-
-bookstore/
-│
-├── src/
-│   ├── main/
-│   │   ├── java/bookstore/
-│   │   │   ├── application/        # Casos de uso (servicios de aplicación)
-│   │   │   ├── domain/             # Entidades y lógica de negocio
-│   │   │   ├── infrastructure/     # Adaptadores (persistencia, controladores, etc.)
-│   │   │   └── HexagonalArchitectureApplication.java  # Clase principal
-│   │   └── resources/
-│   │       ├── application.properties   # Configuración del proyecto
-│   │       └── data.sql (opcional)      # Datos iniciales
-│   └── test/                            # Tests unitarios y de integración
-│
-├── pom.xml
-└── README.md
-```
 ````
 
 ---
