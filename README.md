@@ -19,7 +19,7 @@ Su objetivo es mostrar una estructura limpia, desacoplada y fácil de mantener.
 
 ## 🏗️ Estructura del proyecto
 
-```
+```markdown
 
 bookstore/
 │
@@ -37,7 +37,7 @@ bookstore/
 │
 ├── pom.xml
 └── README.md
-
+```
 ````
 
 ---
@@ -149,9 +149,3 @@ Este proyecto se distribuye bajo la licencia **MIT** — puedes usarlo librement
 
 ✉️ **Autor:** Agustín Rodríguez Aguilar
 
-```
-
----
-
-¿Quieres que te lo personalice con el **nombre real de tu proyecto** (por ejemplo “Bookstore Hexagonal”) y con tu **nombre o GitHub** en el autor?
-```
