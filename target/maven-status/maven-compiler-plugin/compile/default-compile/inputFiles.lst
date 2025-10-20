@@ -1,0 +1,11 @@
+C:\Users\usuario\eclipse-workspace\bookstore\src\bookstore\core\domain\Book.java
+C:\Users\usuario\eclipse-workspace\bookstore\src\bookstore\core\domain\BookDoesNotExistException.java
+C:\Users\usuario\eclipse-workspace\bookstore\src\bookstore\core\driven_ports\BookRepository.java
+C:\Users\usuario\eclipse-workspace\bookstore\src\bookstore\core\driver_ports\BookService.java
+C:\Users\usuario\eclipse-workspace\bookstore\src\bookstore\core\driver_ports\BookServiceImpl.java
+C:\Users\usuario\eclipse-workspace\bookstore\src\bookstore\db_driven_adapter\domain\BookEntity.java
+C:\Users\usuario\eclipse-workspace\bookstore\src\bookstore\db_driven_adapter\jparepository\HAAJpaRepository.java
+C:\Users\usuario\eclipse-workspace\bookstore\src\bookstore\db_driven_adapter\jparepository\JpaBookRepository.java
+C:\Users\usuario\eclipse-workspace\bookstore\src\bookstore\HexagonalArchitectureApplication.java
+C:\Users\usuario\eclipse-workspace\bookstore\src\bookstore\SpringBeans.java
+C:\Users\usuario\eclipse-workspace\bookstore\src\bookstore\ui_driver_adapter\BookController.java
